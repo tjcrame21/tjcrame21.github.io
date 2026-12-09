@@ -1,126 +1,411 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Tyler Cramer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tyler Cramer | Photonics Design Engineer</title>
+  <meta name="description" content="Tyler Cramer is a photonics design engineer at Lightmatter, leading circuit-level layout and simulation for high-speed optical interconnects in silicon photonics, on both silicon and silicon nitride.">
+  <meta property="og:title" content="Tyler Cramer | Photonics Design Engineer">
+  <meta property="og:description" content="Photonics design engineer working on high-speed optical interconnects in silicon photonics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.tyler-cramer-photonics.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3ETC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>Tyler Cramer</h1>
-  <p>Optics and Photonics Engineer</p>
-  <p>tjcrame@gmail.com</p>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="tabs">
-    <button class="tab-button active" onclick="openTab(event, 'home')">Home</button>
-    <button class="tab-button" onclick="openTab(event, 'about')">About</button>
-    <button class="tab-button" onclick="openTab(event, 'research')">R & D</button>
-    <button class="tab-button" onclick="openTab(event, 'skills')">Skills</button>
-  </div>
-
-  <div id="home" class="tab-content active">
-    <h2>Home</h2>
-    <p>...</p>
-  </div>
-
-  <div id="skills" class="tab-content">
-  <h2>Skills</h2>
-  <script>
-    fetch("skills.html")
-      .then(response => response.text())
-      .then(html => {
-       document.getElementById("skills").innerHTML = html;
-    });
-  </script>
-  <p>...</p>
-  </div>
-
-  <div id="about" class="tab-content">
-    <h2>About</h2>
-    <pre id="Biography2"></pre>
-    <script>
-          fetch("Biography2.txt")
-            .then(response => response.text())
-            .then(text => {
-              document.getElementById("Biography2").textContent = text;
-            });
-    </script>
-    <h2>Publications</h2>
-    <pre id="Publications"></pre>
-    <script>
-          fetch("Publications.txt")
-            .then(response => response.text())
-            .then(text => {
-              document.getElementById("Publications").textContent = text;
-            });
-    </script>
-    <h2>Patents</h2>
-    <pre id="Patents"></pre>
-    <script>
-          fetch("Patents.txt")
-            .then(response => response.text())
-            .then(text => {
-              document.getElementById("Patents").textContent = text;
-            });
-    </script>
-  </div>
-
-  <div id="research" class="tab-content">
-    <h2>Acousto-Optics</h2>
-    <div class="video-container">
-      <iframe
-        src="https://www.youtube.com/embed/OQdzJr4ojE8"
-        title="YouTube video player"
-        frameborder="0"
-        allowfullscreen>
-      </iframe>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Tyler Cramer</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications &amp; Patents</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
     </div>
-    <p>...</p>
-    <h2>Frequency Arrays and Phased Arrays</h2>
-    <div class="video-container">
-      <iframe
-        src="https://www.youtube.com/embed/dlyz72BiigU"
-        title="YouTube video player"
-        frameborder="0"
-        allowfullscreen>
-      </iframe>
-      <iframe
-        src="https://www.youtube.com/embed/r0VXdIX7FCo"
-        title="YouTube video player"
-        frameborder="0"
-        allowfullscreen>
-      </iframe>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Photonics Design Engineer</p>
+        <h1>Tyler Cramer</h1>
+        <p class="hero-lead">Designing high-speed optical interconnects in silicon photonics.</p>
+        <p class="hero-text">
+          I&rsquo;m a photonics design engineer at Lightmatter, where I lead circuit-level layout and
+          simulation for high-speed optical interconnects built on silicon and silicon nitride (SiN) photonic
+          platforms.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#research">View research</a>
+          <a class="btn btn-ghost" href="mailto:tjcrame@gmail.com">Get in touch</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Current</dt><dd>Photonics Design Engineer, Lightmatter</dd></div>
+          <div><dt>Education</dt><dd>M.S. &amp; B.S. Electrical Engineering, Clemson University</dd></div>
+          <div><dt>Current focus</dt><dd>High-speed silicon photonic interconnects</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">About</p>
+          <h2>Background</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="prose">
+            <p>
+              Tyler Cramer is an optics and photonics engineer from North Charleston, South Carolina. He began
+              working in optics during his sophomore year at Clemson University in the Microphotonics Lab, where he
+              studied the properties of structured light and applied them to quantum key distribution systems.
+              Alongside his research, he led a STEM outreach program for students at a local high school and
+              contributed to Clemson&rsquo;s Rocketry Team as a member of the Avionics Team.
+            </p>
+            <p>
+              Tyler completed his bachelor&rsquo;s degree in Electrical Engineering in 2023, with minors in
+              Mathematics and Physics, and stayed at Clemson for his master&rsquo;s degree. Continuing his research in
+              the Microphotonics Lab, he developed a
+              novel high-speed beam-steering mechanism by combining multiple frequencies on an acousto-optic
+              deflector and demonstrated its potential for computational imaging. Alongside his research
+              responsibilities, he trained and mentored several undergraduate students on a range of lab research
+              projects.
+            </p>
+            <p>
+              After completing his master&rsquo;s degree, and although he initially intended to continue to a PhD at
+              Clemson, Tyler chose to transition into industry to pursue faster-moving opportunities in applied photonics research and development. He
+              began working on free-space optical communication systems at the Naval Information Warfare Center
+              under Dr. Wells, before seeking opportunities focused more directly on cutting-edge beam-steering and
+              beam-shaping technologies.
+            </p>
+            <p>
+              After receiving an offer from Analog Photonics, Tyler moved to Boston to join the Advanced Projects
+              Team, where he worked on phased-array LiDAR and other photonic integrated circuit technologies. During
+              his time at Analog Photonics, he helped develop digital signal processing algorithms for novel
+              LiDAR signals, led the design and layout for Phase&nbsp;1 of the ManTech project (Analog
+              Photonics&rsquo; first effort in thin-film lithium niobate), and developed the simulations for the
+              TAPNA acousto-optic beam steering project.
+            </p>
+            <p>
+              Tyler is now a Photonics Design Engineer at Lightmatter, where he is the engineer leading
+              circuit-level layout and simulation for high-speed interconnects on both silicon and silicon nitride
+              (SiN) platforms, work that is moving Lightmatter&rsquo;s interconnect technology toward its initial
+              product release.
+            </p>
+          </div>
+
+          <aside class="card timeline-card">
+            <h3>Experience</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-role">Photonics Design Engineer</span>
+                <span class="tl-org">Lightmatter</span>
+                <span class="tl-note">Lead for circuit-level layout &amp; simulation, high-speed Si/SiN interconnects</span>
+              </li>
+              <li>
+                <span class="tl-role">Advanced Projects Team</span>
+                <span class="tl-org">Analog Photonics &middot; Boston, MA</span>
+                <span class="tl-note">Phased-array LiDAR, TFLN PICs, LiDAR DSP</span>
+              </li>
+              <li>
+                <span class="tl-role">Free-Space Optical Communications</span>
+                <span class="tl-org">Naval Information Warfare Center</span>
+              </li>
+              <li>
+                <span class="tl-role">Graduate Researcher</span>
+                <span class="tl-org">Microphotonics Lab, Clemson University</span>
+                <span class="tl-note">Acousto-optic beam steering, computational imaging</span>
+              </li>
+              <li>
+                <span class="tl-role">Undergraduate Researcher</span>
+                <span class="tl-org">Microphotonics Lab, Clemson University</span>
+                <span class="tl-note">Structured light for quantum key distribution</span>
+              </li>
+            </ol>
+            <h3>Education</h3>
+            <p class="edu">
+              <strong>M.S. Electrical Engineering</strong>, 2024<br>
+              Clemson University<br>
+              <span class="muted">Thesis: HOBBIT with engineered light frequencies</span>
+            </p>
+            <p class="edu">
+              <strong>B.S. Electrical Engineering</strong>, 2023<br>
+              Clemson University<br>
+              <span class="muted">Minors in Mathematics and Physics</span>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section id="research" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">R &amp; D</p>
+          <h2>Research &amp; Development</h2>
+        </div>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>Acousto-Optics</h3>
+            <p>
+              High-speed beam steering by driving an acousto-optic deflector with many frequencies at once, the
+              basis of the HOBBIT work on engineered light frequencies at Clemson&rsquo;s Microphotonics Lab, and
+              FDTD modeling of the coupled piezoelectric and elastic-wave equations behind these devices.
+            </p>
+          </div>
+          <div class="media-grid one">
+            <figure class="figure">
+              <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/OQdzJr4ojE8" title="FDTD for piezoelectric coupled equations" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <figcaption>FDTD for piezoelectric coupled equations</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>Frequency Arrays and Phased Arrays</h3>
+            <p>
+              Steering and shaping light by controlling the frequencies and phases of many emitters, from
+              frequency diverse arrays for terahertz beam steering to high-speed scanning of orbital angular
+              momentum (OAM) modes.
+            </p>
+          </div>
+          <div class="media-grid">
+            <figure class="figure">
+              <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dlyz72BiigU" title="Frequency diverse array for terahertz beam steering" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <figcaption>Frequency diverse array for terahertz beam steering</figcaption>
+            </figure>
+            <figure class="figure">
+              <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/r0VXdIX7FCo" title="High-speed OAM mode scanning" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <figcaption>High-speed OAM mode scanning</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>Integrated Photonics</h3>
+            <p>
+              Photonic integrated circuits for high-speed interconnects in silicon and SiN and for phased-array
+              LiDAR, including design and layout for Analog Photonics&rsquo; first thin-film lithium niobate effort,
+              and device modeling such as carrier-injection PIN phase shifters.
+            </p>
+          </div>
+          <div class="media-grid">
+            <figure class="figure">
+              <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ZPgUOVOTAx4" title="Ring resonator" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <figcaption>Ring resonator</figcaption>
+            </figure>
+            <figure class="figure">
+              <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/51a4KhrZrfg" title="PIN diode simulation" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <figcaption>PIN diode simulation</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="Image/stack.png" width="1923" height="803" alt="Cross-section of a silicon PIN phase shifter: n++, n+, n, intrinsic, p, p+ and p++ regions between oxide layers, 500 nm wide and 210 nm tall" loading="lazy">
+              <figcaption>PIN phase shifter cross-section (500&nbsp;nm &times; 210&nbsp;nm rib).</figcaption>
+            </figure>
+            <figure class="figure">
+              <button class="gif-toggle" type="button" data-still="Videos/video_still.png" data-gif="Videos/carriers_and_deps.gif" aria-label="Play the carrier injection animation">
+                <img src="Videos/video_still.png" width="813" height="299" alt="Simulated electron density and carrier-induced index change in a PIN modulator" loading="lazy">
+                <span class="play-badge">&#9654; Play</span>
+              </button>
+              <figcaption>Carrier injection sweep: electron density and carrier-induced index change.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>Diffractive Optic Design and Fabrication</h3>
+            <p>Diffractive optics designed and fabricated for log-polar conformal mapping.</p>
+          </div>
+          <div class="media-grid">
+            <figure class="figure">
+              <a href="Image/pha15.jpg" target="_blank" rel="noopener"><img src="Image/pha15.jpg" width="2000" height="2000" alt="Phase pattern of the log-polar wrapper element" loading="lazy"></a>
+              <figcaption>Wrapper</figcaption>
+            </figure>
+            <figure class="figure">
+              <a href="Image/pha16.jpg" target="_blank" rel="noopener"><img src="Image/pha16.jpg" width="2000" height="2000" alt="Phase pattern of the log-polar phase corrector element" loading="lazy"></a>
+              <figcaption>Phase corrector</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <div class="topic-grid">
+          <article class="card topic">
+            <h3>Computational Imaging and Holography</h3>
+            <p>
+              Using engineered, time-varying structured light for computational imaging, the subject of the HOBBIT
+              thesis at Clemson (2024).
+            </p>
+          </article>
+          <article class="card topic">
+            <h3>Free Space Optical Communications</h3>
+            <p>
+              Free-space optical communication systems at the Naval Information Warfare Center, and research on
+              optical propagation through underwater turbulence using off-axis Bessel-Gauss beam probing.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS & PATENTS ============ -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Publications &amp; Patents</p>
+          <h2>Papers, Thesis &amp; Patents</h2>
+        </div>
+
+        <h3 class="group-title">Papers &amp; Thesis</h3>
+
+        <div class="pub-year">
+          <h4>2025</h4>
+          <ul class="pub-list">
+            <li class="pub">
+              <p class="pub-title">Optimized optical propagation through underwater turbulence using off-axis Bessel-Gauss beam probing</p>
+              <p class="pub-authors">J. P. Wiley, E. Robertson, <strong>T. Cramer</strong>, J. K. Miller, and E. G. Johnson</p>
+              <p class="pub-venue"><em>Optics Express</em>, vol. 33, no. 8, pp. 17869&ndash;17883, Apr. 2025</p>
+              <a class="pub-link" href="https://doi.org/10.1364/OE.561320" target="_blank" rel="noopener">DOI: 10.1364/OE.561320</a>
+            </li>
+            <li class="pub">
+              <p class="pub-title">Phase Modulated Coherently Coupled Orbital Angular Momentum for FMCW Ranging and Velocimetry</p>
+              <p class="pub-authors">E. Robertson, J. Wiley, <strong>T. Cramer</strong>, J. K. Miller, and E. G. Johnson</p>
+              <p class="pub-venue"><em>IEEE Photonics Technology Letters</em>, vol. 37, no. 17, pp. 997&ndash;1000, Sep. 2025</p>
+              <a class="pub-link" href="https://doi.org/10.1109/lpt.2025.3576653" target="_blank" rel="noopener">DOI: 10.1109/lpt.2025.3576653</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year">
+          <h4>2024</h4>
+          <ul class="pub-list">
+            <li class="pub">
+              <p class="pub-title">Higher order Bessel beams integrated in time (HOBBIT) with engineered light frequencies (ELFs)</p>
+              <p class="pub-authors"><strong>T. Cramer</strong>, J. K. Miller, M. Reid, E. Robertson, J. Wiley, and E. G. Johnson</p>
+              <p class="pub-venue"><em>Optics Express</em>, vol. 32, no. 20, p. 34966, Sep. 2024</p>
+              <a class="pub-link" href="https://doi.org/10.1364/oe.534698" target="_blank" rel="noopener">DOI: 10.1364/oe.534698</a>
+            </li>
+            <li class="pub">
+              <span class="tag">Thesis</span>
+              <p class="pub-title">Higher Order Bessel Beams Integrated in Time (HOBBIT) With Engineered Light Frequencies and Applications in Computational Imaging</p>
+              <p class="pub-authors"><strong>T. Cramer</strong></p>
+              <p class="pub-venue">Clemson University, <em>All Theses</em> 4445, 2024</p>
+            </li>
+          </ul>
+        </div>
+
+        <h3 id="patents" class="group-title">Patents</h3>
+        <div class="pub-year">
+          <h4>2024</h4>
+          <ul class="pub-list">
+            <li class="pub">
+              <span class="tag">Published</span>
+              <p class="pub-title">Tunable orbital angular momentum system</p>
+              <p class="pub-venue">U.S. Patent Application Publication US20250164851A1</p>
+              <a class="pub-link" href="https://patents.google.com/patent/US20250164851A1" target="_blank" rel="noopener">View on Google Patents</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year">
+          <h4>Pending</h4>
+          <ul class="pub-list">
+            <li class="pub">
+              <span class="tag">Provisional</span>
+              <p class="pub-title">Acousto-optic control system for hybrid classical and quantum QKD</p>
+            </li>
+            <li class="pub">
+              <span class="tag tag-soft">Forthcoming</span>
+              <p class="pub-title">Signals and methods for single-shot continuous-wave LiDAR</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Skills</p>
+          <h2>Tools &amp; Techniques</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card skill">
+            <h3>Computational Modeling</h3>
+            <ul class="chips">
+              <li>Maxwell&rsquo;s equations: FDTD, FDFD, mode &amp; EME</li>
+              <li>Elastic waves: FDTD</li>
+              <li>Electrostatics: finite volume method (FVM)</li>
+              <li>Heat transfer: FVM</li>
+              <li>Scalar wave propagation: angular spectrum / Fourier</li>
+              <li>Optical turbulence: spectral method / Fourier</li>
+              <li class="chip-progress">Charge transport (drift-diffusion) FVM <span>In progress</span></li>
+            </ul>
+          </article>
+          <article class="card skill">
+            <h3>Simulation Tools</h3>
+            <ul class="chips">
+              <li>Lumerical: FDTD, FDE, EME, CHARGE</li>
+              <li>Tidy3D: FDTD, Mode, Charge</li>
+              <li>Amazon Palace: RF design</li>
+              <li>Vivado: SystemVerilog</li>
+            </ul>
+          </article>
+          <article class="card skill">
+            <h3>Fabrication</h3>
+            <ul class="chips">
+              <li>Spin &amp; sputter coating</li>
+              <li>UV lithography</li>
+              <li>Plasma etching</li>
+            </ul>
+          </article>
+          <article class="card skill">
+            <h3>Design &amp; Layout</h3>
+            <ul class="chips">
+              <li>Python: gdsfactory</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2>Get in touch</h2>
+        <p>Interested in beam steering, integrated photonics or a collaboration? Send me an email.</p>
+        <a class="btn btn-primary" href="mailto:tjcrame@gmail.com">tjcrame@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Tyler Cramer</span>
+      <a href="#top">Back to top &uarr;</a>
     </div>
-    <h2>Integrated Photonics</h2>
-    <div class="video-container">
-      <iframe
-        src="https://www.youtube.com/embed/ZPgUOVOTAx4"
-        title="YouTube video player"
-        frameborder="0"
-        allowfullscreen>
-      </iframe>
-      <iframe
-        src="https://www.youtube.com/embed/51a4KhrZrfg"
-        title="YouTube video player"
-        frameborder="0"
-        allowfullscreen>
-      
-      </iframe>
-    </div>
-    <h2>Diffractive Optic Design and Fabrication</h2>
-       <div class="image-container">
-         <img src="image/pha15.jpg" alt="Wrapper">
-         <img src="image/pha16.jpg" alt="Phase Corrector">
-       </div>
-    <p>Diffractive Optics Displayed for Log-Polar Conformal Mapping</p>
-    <h2>Computational Imaging and Holography</h2>
-    <p>...</p>
-    <h2>Free Space Optical Communications</h2>
-    <p>...</p>
-  </div>
+  </footer>
 
   <script src="layout.js"></script>
-
-
-  
 </body>
 </html>
